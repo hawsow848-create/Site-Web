@@ -1,0 +1,73 @@
+:root {
+  --sibico-navy: #102a43;
+  --sibico-navy-soft: #1b3b5a;
+  --sibico-tech: #168aad;
+  --sibico-action: #2448d8;
+  --sibico-action-hover: #1d3ab8;
+  --sibico-ice: #edf3ff;
+  --sibico-gold: #d5a33a;
+  --sibico-surface: #f2f5f8;
+  --sibico-white: #ffffff;
+  --sibico-ink: #102a43;
+  --sibico-muted: #486581;
+  --sibico-border: #d9e2ec;
+  --font-display: "Manrope", system-ui, -apple-system, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: var(--sibico-ink);
+    background-color: var(--sibico-white);
+    scroll-behavior: smooth;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+  }
+
+  p {
+    line-height: 1.65;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--sibico-action);
+    outline-offset: 3px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-tech {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.shadow-institutional {
+  box-shadow: 0 12px 36px rgba(16, 42, 67, 0.08);
+}
+
+.shadow-floating-strip {
+  box-shadow: 0 18px 44px rgba(16, 42, 67, 0.1);
+}
